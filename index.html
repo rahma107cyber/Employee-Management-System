@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Employee Management System portfolio demo">
+<title>Employee Management System | Portfolio Demo</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="#">RE<span>.</span></a><nav><a href="#dashboard">Dashboard</a><a href="#workspace">Workspace</a><a href="#about">About</a></nav></header>
+<main>
+<section class="hero"><div><p class="eyebrow">PORTFOLIO PROJECT · FRONT-END DEMO</p><h1>Employee Management System</h1><p>Organize employee records, departments, and work status.</p></div><span class="hero-mark">◎</span></section>
+<section id="dashboard" class="stats" aria-label="Summary"></section>
+<section id="workspace" class="panel">
+<div class="panel-head"><div><p class="eyebrow">MANAGEMENT</p><h2 id="sectionTitle">Overview</h2></div><div class="actions"><input id="search" type="search" placeholder="Search..." aria-label="Search"><button id="addBtn" class="primary">+ Add new</button></div></div>
+<div id="content" class="content"></div>
+</section>
+<section id="about" class="about"><h2>About this project</h2><p>This responsive front-end demonstration is built with HTML, CSS, and JavaScript. It showcases interface design and interactive browser-side functionality. Data is stored locally in this browser; no server or database is connected.</p></section>
+<footer>Designed as a learning and portfolio project · HTML · CSS · JavaScript</footer>
+</main>
+<dialog id="editor"><form method="dialog" id="editForm"><div class="dialog-head"><h2 id="formTitle">Add item</h2><button class="icon-btn" value="cancel" aria-label="Close">×</button></div><div id="formFields" class="form-fields"></div><div class="dialog-actions"><button class="secondary" value="cancel">Cancel</button><button class="primary" id="saveBtn" value="default">Save</button></div></form></dialog>
+<script>window.PROJECT_DATA = {"title": "Employee Management System", "subtitle": "Organize employee records, departments, and work status.", "kind": "employees", "items": [{"id": 201, "name": "Ahmed Samir", "department": "IT", "role": "IT Specialist", "status": "Active"}, {"id": 202, "name": "Nour Hany", "department": "HR", "role": "HR Assistant", "status": "Active"}, {"id": 203, "name": "Youssef Adel", "department": "Finance", "role": "Accountant", "status": "On Leave"}], "fields": ["name", "department", "role", "status"]};</script><script src="script.js"></script>
+</body></html>
